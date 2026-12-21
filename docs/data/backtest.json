@@ -7,27 +7,26 @@
     "random_baseline": 1.0928,
     "strategies": {
       "智能加权": {
-        "avg_red_match": 1.11,
-        "blue_accuracy": 0.08,
+        "avg_red_match": 1.04,
+        "blue_accuracy": 0.05,
         "distribution": {
-          "1": 53,
-          "0": 20,
-          "2": 24,
-          "3": 2,
-          "4": 1
+          "1": 46,
+          "0": 27,
+          "2": 23,
+          "3": 4
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              1,
-              13,
-              14,
+              3,
+              5,
               23,
-              29,
-              31
+              25,
+              26,
+              29
             ],
-            "predicted_blue": 10,
+            "predicted_blue": 5,
             "actual_red": [
               9,
               12,
@@ -37,7 +36,7 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 0,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -47,14 +46,14 @@
           {
             "period": "2026110",
             "predicted_red": [
-              11,
+              4,
+              8,
+              9,
               12,
-              22,
-              30,
-              31,
+              28,
               32
             ],
-            "predicted_blue": 6,
+            "predicted_blue": 13,
             "actual_red": [
               2,
               5,
@@ -74,14 +73,14 @@
           {
             "period": "2026111",
             "predicted_red": [
+              4,
               6,
-              7,
-              8,
-              11,
-              15,
-              31
+              13,
+              14,
+              28,
+              30
             ],
-            "predicted_blue": 13,
+            "predicted_blue": 16,
             "actual_red": [
               6,
               7,
@@ -91,24 +90,24 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 3,
+            "red_match": 2,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
-            "fortune_eligible": true,
-            "fortune_amount": 5
+            "fortune_eligible": false,
+            "fortune_amount": 0
           },
           {
             "period": "2026112",
             "predicted_red": [
-              1,
-              12,
-              16,
-              19,
-              27,
-              31
+              5,
+              7,
+              18,
+              25,
+              26,
+              33
             ],
-            "predicted_blue": 3,
+            "predicted_blue": 11,
             "actual_red": [
               1,
               4,
@@ -118,22 +117,22 @@
               29
             ],
             "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
+            "red_match": 0,
+            "blue_match": 1,
+            "prize": "六等奖",
+            "prize_amount": 5,
             "fortune_eligible": false,
             "fortune_amount": 0
           },
           {
             "period": "2026113",
             "predicted_red": [
+              2,
               4,
-              10,
-              12,
-              16,
-              25,
-              30
+              13,
+              27,
+              30,
+              31
             ],
             "predicted_blue": 14,
             "actual_red": [
@@ -155,26 +154,27 @@
         ]
       },
       "三区均衡": {
-        "avg_red_match": 0.93,
-        "blue_accuracy": 0.05,
+        "avg_red_match": 1.23,
+        "blue_accuracy": 0.06,
         "distribution": {
-          "1": 45,
-          "0": 33,
-          "2": 18,
-          "3": 4
+          "2": 30,
+          "1": 38,
+          "0": 24,
+          "3": 7,
+          "4": 1
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              1,
-              8,
-              14,
-              15,
-              24,
-              33
+              9,
+              11,
+              13,
+              20,
+              27,
+              31
             ],
-            "predicted_blue": 10,
+            "predicted_blue": 1,
             "actual_red": [
               9,
               12,
@@ -184,7 +184,7 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 2,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -194,14 +194,14 @@
           {
             "period": "2026110",
             "predicted_red": [
-              3,
-              4,
-              13,
+              5,
+              6,
               14,
-              26,
-              28
+              21,
+              28,
+              33
             ],
-            "predicted_blue": 16,
+            "predicted_blue": 1,
             "actual_red": [
               2,
               5,
@@ -222,13 +222,13 @@
             "period": "2026111",
             "predicted_red": [
               4,
-              9,
-              16,
-              19,
+              5,
+              18,
+              20,
               25,
               26
             ],
-            "predicted_blue": 16,
+            "predicted_blue": 3,
             "actual_red": [
               6,
               7,
@@ -248,14 +248,14 @@
           {
             "period": "2026112",
             "predicted_red": [
-              10,
+              9,
               11,
-              20,
+              19,
               21,
-              23,
-              24
+              27,
+              28
             ],
-            "predicted_blue": 8,
+            "predicted_blue": 7,
             "actual_red": [
               1,
               4,
@@ -275,14 +275,14 @@
           {
             "period": "2026113",
             "predicted_red": [
-              2,
-              9,
-              14,
+              1,
+              5,
               17,
-              26,
-              32
+              18,
+              27,
+              31
             ],
-            "predicted_blue": 16,
+            "predicted_blue": 13,
             "actual_red": [
               3,
               4,
@@ -302,27 +302,26 @@
         ]
       },
       "冷热混合": {
-        "avg_red_match": 1.17,
-        "blue_accuracy": 0.06,
+        "avg_red_match": 1.1,
+        "blue_accuracy": 0.05,
         "distribution": {
+          "0": 29,
           "1": 42,
-          "0": 23,
-          "2": 31,
-          "4": 1,
-          "3": 3
+          "3": 10,
+          "2": 19
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              11,
-              16,
-              28,
-              29,
-              32,
-              33
+              2,
+              5,
+              6,
+              7,
+              15,
+              16
             ],
-            "predicted_blue": 4,
+            "predicted_blue": 15,
             "actual_red": [
               9,
               12,
@@ -342,14 +341,14 @@
           {
             "period": "2026110",
             "predicted_red": [
-              5,
-              12,
+              11,
               14,
-              25,
-              28,
-              32
+              15,
+              18,
+              22,
+              31
             ],
-            "predicted_blue": 7,
+            "predicted_blue": 5,
             "actual_red": [
               2,
               5,
@@ -359,7 +358,7 @@
               32
             ],
             "actual_blue": 14,
-            "red_match": 2,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -369,14 +368,14 @@
           {
             "period": "2026111",
             "predicted_red": [
-              6,
-              10,
+              8,
               11,
-              12,
-              13,
-              27
+              14,
+              19,
+              25,
+              32
             ],
-            "predicted_blue": 9,
+            "predicted_blue": 5,
             "actual_red": [
               6,
               7,
@@ -386,24 +385,24 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
+            "red_match": 2,
+            "blue_match": 1,
+            "prize": "六等奖",
+            "prize_amount": 5,
             "fortune_eligible": false,
             "fortune_amount": 0
           },
           {
             "period": "2026112",
             "predicted_red": [
-              1,
-              3,
-              4,
-              9,
+              2,
+              8,
+              11,
               14,
-              30
+              21,
+              25
             ],
-            "predicted_blue": 13,
+            "predicted_blue": 14,
             "actual_red": [
               1,
               4,
@@ -413,7 +412,7 @@
               29
             ],
             "actual_blue": 11,
-            "red_match": 2,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -423,14 +422,14 @@
           {
             "period": "2026113",
             "predicted_red": [
-              1,
-              3,
-              9,
+              2,
+              4,
               12,
-              13,
-              25
+              15,
+              30,
+              33
             ],
-            "predicted_blue": 10,
+            "predicted_blue": 8,
             "actual_red": [
               3,
               4,
@@ -440,7 +439,7 @@
               30
             ],
             "actual_blue": 11,
-            "red_match": 1,
+            "red_match": 2,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -450,26 +449,26 @@
         ]
       },
       "遗漏优先": {
-        "avg_red_match": 1.04,
-        "blue_accuracy": 0.02,
+        "avg_red_match": 0.99,
+        "blue_accuracy": 0.09,
         "distribution": {
-          "1": 46,
-          "0": 27,
-          "2": 23,
-          "3": 4
+          "0": 26,
+          "1": 52,
+          "2": 19,
+          "3": 3
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              3,
+              7,
               10,
               16,
-              21,
+              26,
               29,
               32
             ],
-            "predicted_blue": 5,
+            "predicted_blue": 10,
             "actual_red": [
               9,
               12,
@@ -479,7 +478,7 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 0,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -489,14 +488,14 @@
           {
             "period": "2026110",
             "predicted_red": [
-              7,
-              10,
-              21,
+              8,
+              16,
               23,
               25,
+              29,
               32
             ],
-            "predicted_blue": 10,
+            "predicted_blue": 11,
             "actual_red": [
               2,
               5,
@@ -506,7 +505,7 @@
               32
             ],
             "actual_blue": 14,
-            "red_match": 1,
+            "red_match": 2,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -516,14 +515,14 @@
           {
             "period": "2026111",
             "predicted_red": [
-              7,
+              3,
               8,
               10,
               23,
               27,
               29
             ],
-            "predicted_blue": 10,
+            "predicted_blue": 11,
             "actual_red": [
               6,
               7,
@@ -533,7 +532,7 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 1,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -543,11 +542,11 @@
           {
             "period": "2026112",
             "predicted_red": [
-              1,
               3,
               10,
-              25,
-              27,
+              18,
+              21,
+              23,
               29
             ],
             "predicted_blue": 13,
@@ -560,7 +559,7 @@
               29
             ],
             "actual_blue": 11,
-            "red_match": 2,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -571,11 +570,11 @@
             "period": "2026113",
             "predicted_red": [
               8,
-              10,
-              20,
+              13,
+              18,
               21,
-              24,
-              25
+              25,
+              27
             ],
             "predicted_blue": 7,
             "actual_red": [
@@ -587,7 +586,7 @@
               30
             ],
             "actual_blue": 11,
-            "red_match": 2,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -597,26 +596,26 @@
         ]
       },
       "和值控制": {
-        "avg_red_match": 1.18,
-        "blue_accuracy": 0.07,
+        "avg_red_match": 1.01,
+        "blue_accuracy": 0.02,
         "distribution": {
-          "1": 49,
-          "2": 21,
-          "0": 21,
-          "3": 9
+          "0": 31,
+          "1": 42,
+          "2": 22,
+          "3": 5
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              5,
-              8,
-              9,
-              12,
-              23,
-              24
+              6,
+              11,
+              14,
+              24,
+              29,
+              31
             ],
-            "predicted_blue": 6,
+            "predicted_blue": 7,
             "actual_red": [
               9,
               12,
@@ -626,10 +625,10 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 2,
-            "blue_match": 1,
-            "prize": "六等奖",
-            "prize_amount": 5,
+            "red_match": 0,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
             "fortune_eligible": false,
             "fortune_amount": 0
           },
@@ -637,13 +636,13 @@
             "period": "2026110",
             "predicted_red": [
               1,
-              6,
-              18,
-              26,
-              27,
-              29
+              2,
+              11,
+              17,
+              25,
+              27
             ],
-            "predicted_blue": 16,
+            "predicted_blue": 2,
             "actual_red": [
               2,
               5,
@@ -663,14 +662,14 @@
           {
             "period": "2026111",
             "predicted_red": [
-              6,
-              8,
-              9,
-              13,
-              29,
-              30
+              5,
+              10,
+              11,
+              21,
+              24,
+              27
             ],
-            "predicted_blue": 5,
+            "predicted_blue": 13,
             "actual_red": [
               6,
               7,
@@ -680,24 +679,24 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 1,
-            "blue_match": 1,
-            "prize": "六等奖",
-            "prize_amount": 5,
+            "red_match": 0,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
             "fortune_eligible": false,
             "fortune_amount": 0
           },
           {
             "period": "2026112",
             "predicted_red": [
-              2,
-              3,
+              4,
               6,
-              24,
-              26,
-              28
+              12,
+              17,
+              21,
+              27
             ],
-            "predicted_blue": 2,
+            "predicted_blue": 12,
             "actual_red": [
               1,
               4,
@@ -707,24 +706,24 @@
               29
             ],
             "actual_blue": 11,
-            "red_match": 0,
+            "red_match": 3,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
+            "fortune_eligible": true,
+            "fortune_amount": 5
           },
           {
             "period": "2026113",
             "predicted_red": [
-              5,
-              10,
+              4,
+              12,
               15,
-              25,
-              31,
-              32
+              16,
+              21,
+              23
             ],
-            "predicted_blue": 3,
+            "predicted_blue": 10,
             "actual_red": [
               3,
               4,
@@ -734,7 +733,7 @@
               30
             ],
             "actual_blue": 11,
-            "red_match": 0,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -744,26 +743,26 @@
         ]
       },
       "连号感知": {
-        "avg_red_match": 1.03,
-        "blue_accuracy": 0.09,
+        "avg_red_match": 0.98,
+        "blue_accuracy": 0.04,
         "distribution": {
-          "0": 26,
-          "1": 50,
-          "3": 5,
-          "2": 19
+          "0": 32,
+          "1": 42,
+          "2": 22,
+          "3": 4
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              2,
+              1,
+              4,
               5,
-              12,
-              25,
-              31,
-              32
+              14,
+              19,
+              27
             ],
-            "predicted_blue": 2,
+            "predicted_blue": 12,
             "actual_red": [
               9,
               12,
@@ -773,7 +772,7 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 1,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -783,14 +782,14 @@
           {
             "period": "2026110",
             "predicted_red": [
-              12,
-              13,
+              3,
+              4,
               15,
-              16,
-              23,
-              30
+              28,
+              30,
+              32
             ],
-            "predicted_blue": 8,
+            "predicted_blue": 11,
             "actual_red": [
               2,
               5,
@@ -810,14 +809,14 @@
           {
             "period": "2026111",
             "predicted_red": [
-              1,
-              12,
-              13,
-              15,
+              3,
+              5,
+              7,
+              10,
               16,
-              28
+              29
             ],
-            "predicted_blue": 2,
+            "predicted_blue": 16,
             "actual_red": [
               6,
               7,
@@ -827,7 +826,7 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 0,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -837,14 +836,14 @@
           {
             "period": "2026112",
             "predicted_red": [
-              17,
-              20,
-              24,
-              25,
-              28,
+              11,
+              13,
+              14,
+              16,
+              18,
               32
             ],
-            "predicted_blue": 5,
+            "predicted_blue": 4,
             "actual_red": [
               1,
               4,
@@ -864,14 +863,14 @@
           {
             "period": "2026113",
             "predicted_red": [
-              5,
-              8,
-              14,
-              24,
-              25,
-              30
+              3,
+              12,
+              19,
+              21,
+              23,
+              24
             ],
-            "predicted_blue": 8,
+            "predicted_blue": 14,
             "actual_red": [
               3,
               4,
@@ -892,34 +891,34 @@
       }
     },
     "best_strategy": {
-      "name": "和值控制",
-      "avg_red_match": 1.18,
-      "improvement": 0.0872
+      "name": "三区均衡",
+      "avg_red_match": 1.23,
+      "improvement": 0.1372
     },
     "ranking": [
       [
-        "和值控制",
-        1.18
+        "三区均衡",
+        1.23
       ],
       [
         "冷热混合",
-        1.17
+        1.1
       ],
       [
         "智能加权",
-        1.11
-      ],
-      [
-        "遗漏优先",
         1.04
       ],
       [
-        "连号感知",
-        1.03
+        "和值控制",
+        1.01
       ],
       [
-        "三区均衡",
-        0.93
+        "遗漏优先",
+        0.99
+      ],
+      [
+        "连号感知",
+        0.98
       ]
     ]
   },
@@ -930,928 +929,30 @@
     "random_baseline": 1.2812,
     "strategies": {
       "智能加权": {
-        "avg_red_match": 1.4,
-        "blue_accuracy": 0.22,
+        "avg_red_match": 1.16,
+        "blue_accuracy": 0.12,
         "distribution": {
-          "1": 42,
-          "2": 30,
-          "3": 10,
-          "0": 16,
-          "4": 2
-        },
-        "details": [
-          {
-            "period": "2026109",
-            "predicted_red": [
-              1,
-              5,
-              6,
-              10,
-              18,
-              20,
-              25
-            ],
-            "predicted_blue": [
-              4,
-              6,
-              13
-            ],
-            "actual_red": [
-              9,
-              12,
-              15,
-              26,
-              30,
-              33
-            ],
-            "actual_blue": 6,
-            "red_match": 0,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026110",
-            "predicted_red": [
-              16,
-              19,
-              21,
-              22,
-              23,
-              25,
-              33
-            ],
-            "predicted_blue": [
-              1,
-              5,
-              13
-            ],
-            "actual_red": [
-              2,
-              5,
-              16,
-              19,
-              26,
-              32
-            ],
-            "actual_blue": 14,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026111",
-            "predicted_red": [
-              16,
-              18,
-              20,
-              21,
-              26,
-              28,
-              30
-            ],
-            "predicted_blue": [
-              8,
-              9,
-              10
-            ],
-            "actual_red": [
-              6,
-              7,
-              14,
-              22,
-              31,
-              32
-            ],
-            "actual_blue": 5,
-            "red_match": 0,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026112",
-            "predicted_red": [
-              1,
-              4,
-              5,
-              14,
-              18,
-              20,
-              27
-            ],
-            "predicted_blue": [
-              8,
-              12,
-              15
-            ],
-            "actual_red": [
-              1,
-              4,
-              11,
-              12,
-              17,
-              29
-            ],
-            "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026113",
-            "predicted_red": [
-              12,
-              16,
-              17,
-              21,
-              24,
-              30,
-              32
-            ],
-            "predicted_blue": [
-              9,
-              13,
-              15
-            ],
-            "actual_red": [
-              3,
-              4,
-              20,
-              24,
-              29,
-              30
-            ],
-            "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          }
-        ],
-        "fortune_stats": {
-          "eligible_rate": 0.11,
-          "profit_rate": 0.11,
-          "total_fortune": 660,
-          "total_cost": 4200,
-          "net_fortune": -3540
-        }
-      },
-      "三区均衡": {
-        "avg_red_match": 1.15,
-        "blue_accuracy": 0.28,
-        "distribution": {
-          "2": 31,
-          "1": 44,
           "0": 22,
-          "3": 3
-        },
-        "details": [
-          {
-            "period": "2026109",
-            "predicted_red": [
-              4,
-              5,
-              6,
-              12,
-              14,
-              25,
-              26
-            ],
-            "predicted_blue": [
-              6,
-              14,
-              15
-            ],
-            "actual_red": [
-              9,
-              12,
-              15,
-              26,
-              30,
-              33
-            ],
-            "actual_blue": 6,
-            "red_match": 2,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026110",
-            "predicted_red": [
-              4,
-              5,
-              14,
-              17,
-              25,
-              28,
-              29
-            ],
-            "predicted_blue": [
-              1,
-              3,
-              13
-            ],
-            "actual_red": [
-              2,
-              5,
-              16,
-              19,
-              26,
-              32
-            ],
-            "actual_blue": 14,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026111",
-            "predicted_red": [
-              8,
-              11,
-              16,
-              20,
-              23,
-              25,
-              26
-            ],
-            "predicted_blue": [
-              8,
-              9,
-              13
-            ],
-            "actual_red": [
-              6,
-              7,
-              14,
-              22,
-              31,
-              32
-            ],
-            "actual_blue": 5,
-            "red_match": 0,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026112",
-            "predicted_red": [
-              9,
-              10,
-              12,
-              13,
-              19,
-              27,
-              33
-            ],
-            "predicted_blue": [
-              1,
-              2,
-              12
-            ],
-            "actual_red": [
-              1,
-              4,
-              11,
-              12,
-              17,
-              29
-            ],
-            "actual_blue": 11,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026113",
-            "predicted_red": [
-              1,
-              5,
-              12,
-              13,
-              20,
-              24,
-              29
-            ],
-            "predicted_blue": [
-              3,
-              9,
-              12
-            ],
-            "actual_red": [
-              3,
-              4,
-              20,
-              24,
-              29,
-              30
-            ],
-            "actual_blue": 11,
-            "red_match": 3,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": true,
-            "fortune_amount": 60
-          }
-        ],
-        "fortune_stats": {
-          "eligible_rate": 0.02,
-          "profit_rate": 0.02,
-          "total_fortune": 120,
-          "total_cost": 4200,
-          "net_fortune": -4080
-        }
-      },
-      "冷热混合": {
-        "avg_red_match": 1.2,
-        "blue_accuracy": 0.18,
-        "distribution": {
-          "2": 29,
-          "1": 37,
-          "0": 26,
-          "3": 7,
+          "1": 46,
+          "2": 27,
+          "3": 4,
           "4": 1
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              2,
-              3,
-              7,
-              11,
-              12,
-              24,
-              25
-            ],
-            "predicted_blue": [
-              13,
-              14,
-              15
-            ],
-            "actual_red": [
-              9,
-              12,
-              15,
-              26,
-              30,
-              33
-            ],
-            "actual_blue": 6,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026110",
-            "predicted_red": [
-              1,
-              6,
-              11,
-              21,
-              30,
-              31,
-              33
-            ],
-            "predicted_blue": [
-              1,
-              12,
-              14
-            ],
-            "actual_red": [
-              2,
-              5,
-              16,
-              19,
-              26,
-              32
-            ],
-            "actual_blue": 14,
-            "red_match": 0,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026111",
-            "predicted_red": [
-              6,
-              9,
-              12,
-              14,
-              21,
-              22,
-              25
-            ],
-            "predicted_blue": [
-              2,
-              5,
-              8
-            ],
-            "actual_red": [
-              6,
-              7,
-              14,
-              22,
-              31,
-              32
-            ],
-            "actual_blue": 5,
-            "red_match": 3,
-            "blue_match": 1,
-            "prize": "五等奖(含)",
-            "prize_amount": 40,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026112",
-            "predicted_red": [
-              1,
-              4,
-              5,
-              8,
-              16,
-              17,
-              29
-            ],
-            "predicted_blue": [
-              2,
-              5,
-              12
-            ],
-            "actual_red": [
-              1,
-              4,
-              11,
-              12,
-              17,
-              29
-            ],
-            "actual_blue": 11,
-            "red_match": 4,
-            "blue_match": 0,
-            "prize": "四/五等奖(含)",
-            "prize_amount": 30,
-            "fortune_eligible": true,
-            "fortune_amount": 60
-          },
-          {
-            "period": "2026113",
-            "predicted_red": [
-              1,
-              12,
-              16,
-              20,
-              25,
-              27,
-              29
-            ],
-            "predicted_blue": [
-              2,
-              13,
-              15
-            ],
-            "actual_red": [
-              3,
-              4,
-              20,
-              24,
-              29,
-              30
-            ],
-            "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          }
-        ],
-        "fortune_stats": {
-          "eligible_rate": 0.06,
-          "profit_rate": 0.06,
-          "total_fortune": 360,
-          "total_cost": 4200,
-          "net_fortune": -3840
-        }
-      },
-      "遗漏优先": {
-        "avg_red_match": 1.36,
-        "blue_accuracy": 0.18,
-        "distribution": {
-          "1": 41,
-          "0": 19,
-          "3": 13,
-          "2": 26,
-          "4": 1
-        },
-        "details": [
-          {
-            "period": "2026109",
-            "predicted_red": [
-              3,
-              7,
-              16,
-              25,
-              26,
-              29,
-              32
-            ],
-            "predicted_blue": [
-              1,
-              5,
-              13
-            ],
-            "actual_red": [
-              9,
-              12,
-              15,
-              26,
-              30,
-              33
-            ],
-            "actual_blue": 6,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026110",
-            "predicted_red": [
-              3,
-              7,
-              8,
-              18,
-              23,
-              27,
-              29
-            ],
-            "predicted_blue": [
-              1,
-              10,
-              11
-            ],
-            "actual_red": [
-              2,
-              5,
-              16,
-              19,
-              26,
-              32
-            ],
-            "actual_blue": 14,
-            "red_match": 0,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026111",
-            "predicted_red": [
-              3,
-              4,
-              7,
-              10,
-              18,
-              25,
-              31
-            ],
-            "predicted_blue": [
-              5,
-              10,
-              11
-            ],
-            "actual_red": [
-              6,
-              7,
-              14,
-              22,
-              31,
-              32
-            ],
-            "actual_blue": 5,
-            "red_match": 2,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026112",
-            "predicted_red": [
-              1,
-              8,
-              17,
-              18,
-              23,
-              25,
-              27
-            ],
-            "predicted_blue": [
-              2,
-              7,
-              13
-            ],
-            "actual_red": [
-              1,
-              4,
-              11,
-              12,
-              17,
-              29
-            ],
-            "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026113",
-            "predicted_red": [
-              3,
-              8,
-              18,
-              21,
-              24,
-              25,
-              27
-            ],
-            "predicted_blue": [
-              1,
-              2,
-              7
-            ],
-            "actual_red": [
-              3,
-              4,
-              20,
-              24,
-              29,
-              30
-            ],
-            "actual_blue": 11,
-            "red_match": 2,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          }
-        ],
-        "fortune_stats": {
-          "eligible_rate": 0.12,
-          "profit_rate": 0.12,
-          "total_fortune": 720,
-          "total_cost": 4200,
-          "net_fortune": -3480
-        }
-      },
-      "和值控制": {
-        "avg_red_match": 1.35,
-        "blue_accuracy": 0.27,
-        "distribution": {
-          "1": 41,
-          "2": 28,
-          "0": 19,
-          "3": 10,
-          "4": 2
-        },
-        "details": [
-          {
-            "period": "2026109",
-            "predicted_red": [
-              3,
-              5,
-              6,
-              13,
-              21,
-              23,
-              30
-            ],
-            "predicted_blue": [
-              5,
-              11,
-              15
-            ],
-            "actual_red": [
-              9,
-              12,
-              15,
-              26,
-              30,
-              33
-            ],
-            "actual_blue": 6,
-            "red_match": 1,
-            "blue_match": 0,
-            "prize": null,
-            "prize_amount": 0,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026110",
-            "predicted_red": [
               1,
               11,
-              16,
-              19,
-              20,
-              22,
-              30
-            ],
-            "predicted_blue": [
-              1,
-              13,
-              14
-            ],
-            "actual_red": [
-              2,
-              5,
-              16,
-              19,
-              26,
-              32
-            ],
-            "actual_blue": 14,
-            "red_match": 2,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026111",
-            "predicted_red": [
-              4,
-              12,
-              13,
-              19,
-              22,
-              25,
-              29
-            ],
-            "predicted_blue": [
-              4,
-              5,
-              14
-            ],
-            "actual_red": [
-              6,
-              7,
-              14,
-              22,
-              31,
-              32
-            ],
-            "actual_blue": 5,
-            "red_match": 1,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026112",
-            "predicted_red": [
-              10,
-              14,
               15,
               16,
-              17,
+              21,
               28,
               31
             ],
             "predicted_blue": [
-              8,
-              11,
-              15
-            ],
-            "actual_red": [
-              1,
-              4,
-              11,
-              12,
-              17,
-              29
-            ],
-            "actual_blue": 11,
-            "red_match": 1,
-            "blue_match": 1,
-            "prize": "六等奖(含)",
-            "prize_amount": 35,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          },
-          {
-            "period": "2026113",
-            "predicted_red": [
               3,
-              4,
-              5,
-              16,
-              20,
-              22,
-              26
-            ],
-            "predicted_blue": [
-              6,
-              11,
-              14
-            ],
-            "actual_red": [
-              3,
-              4,
-              20,
-              24,
-              29,
-              30
-            ],
-            "actual_blue": 11,
-            "red_match": 3,
-            "blue_match": 1,
-            "prize": "五等奖(含)",
-            "prize_amount": 40,
-            "fortune_eligible": false,
-            "fortune_amount": 0
-          }
-        ],
-        "fortune_stats": {
-          "eligible_rate": 0.11,
-          "profit_rate": 0.11,
-          "total_fortune": 660,
-          "total_cost": 4200,
-          "net_fortune": -3540
-        }
-      },
-      "连号感知": {
-        "avg_red_match": 1.28,
-        "blue_accuracy": 0.27,
-        "distribution": {
-          "1": 43,
-          "0": 17,
-          "2": 35,
-          "3": 5
-        },
-        "details": [
-          {
-            "period": "2026109",
-            "predicted_red": [
-              5,
-              6,
-              11,
-              13,
-              20,
-              24,
-              29
-            ],
-            "predicted_blue": [
-              8,
-              12,
+              15,
               16
             ],
             "actual_red": [
@@ -1863,7 +964,7 @@
               33
             ],
             "actual_blue": 6,
-            "red_match": 0,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -1873,18 +974,18 @@
           {
             "period": "2026110",
             "predicted_red": [
-              1,
-              2,
-              3,
-              18,
-              19,
-              20,
-              33
+              5,
+              10,
+              14,
+              21,
+              23,
+              28,
+              30
             ],
             "predicted_blue": [
-              2,
-              3,
-              13
+              1,
+              4,
+              10
             ],
             "actual_red": [
               2,
@@ -1895,7 +996,7 @@
               32
             ],
             "actual_blue": 14,
-            "red_match": 2,
+            "red_match": 1,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -1905,18 +1006,18 @@
           {
             "period": "2026111",
             "predicted_red": [
-              7,
-              10,
+              5,
+              8,
+              9,
               11,
-              17,
+              12,
               18,
-              20,
-              33
+              20
             ],
             "predicted_blue": [
-              6,
               8,
-              13
+              11,
+              16
             ],
             "actual_red": [
               6,
@@ -1927,7 +1028,7 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 1,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -1937,18 +1038,198 @@
           {
             "period": "2026112",
             "predicted_red": [
+              7,
+              20,
+              22,
+              25,
+              27,
+              30,
+              33
+            ],
+            "predicted_blue": [
+              2,
+              13,
+              14
+            ],
+            "actual_red": [
+              1,
+              4,
+              11,
+              12,
+              17,
+              29
+            ],
+            "actual_blue": 11,
+            "red_match": 0,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026113",
+            "predicted_red": [
               4,
               7,
-              11,
               14,
-              18,
-              28,
+              15,
+              16,
+              23,
+              33
+            ],
+            "predicted_blue": [
+              10,
+              13,
+              14
+            ],
+            "actual_red": [
+              3,
+              4,
+              20,
+              24,
+              29,
+              30
+            ],
+            "actual_blue": 11,
+            "red_match": 1,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          }
+        ],
+        "fortune_stats": {
+          "eligible_rate": 0.05,
+          "profit_rate": 0.05,
+          "total_fortune": 300,
+          "total_cost": 4200,
+          "net_fortune": -3900
+        }
+      },
+      "三区均衡": {
+        "avg_red_match": 1.32,
+        "blue_accuracy": 0.25,
+        "distribution": {
+          "2": 32,
+          "1": 36,
+          "3": 9,
+          "0": 22,
+          "5": 1
+        },
+        "details": [
+          {
+            "period": "2026109",
+            "predicted_red": [
+              8,
+              11,
+              15,
+              20,
+              26,
+              30,
+              31
+            ],
+            "predicted_blue": [
+              6,
+              7,
+              9
+            ],
+            "actual_red": [
+              9,
+              12,
+              15,
+              26,
+              30,
+              33
+            ],
+            "actual_blue": 6,
+            "red_match": 3,
+            "blue_match": 1,
+            "prize": "五等奖(含)",
+            "prize_amount": 40,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026110",
+            "predicted_red": [
+              4,
+              7,
+              15,
+              21,
+              22,
+              24,
+              28
+            ],
+            "predicted_blue": [
+              2,
+              3,
+              14
+            ],
+            "actual_red": [
+              2,
+              5,
+              16,
+              19,
+              26,
+              32
+            ],
+            "actual_blue": 14,
+            "red_match": 0,
+            "blue_match": 1,
+            "prize": "六等奖(含)",
+            "prize_amount": 35,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026111",
+            "predicted_red": [
+              5,
+              9,
+              12,
+              13,
+              14,
+              24,
+              31
+            ],
+            "predicted_blue": [
+              2,
+              13,
+              16
+            ],
+            "actual_red": [
+              6,
+              7,
+              14,
+              22,
+              31,
+              32
+            ],
+            "actual_blue": 5,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026112",
+            "predicted_red": [
+              3,
+              4,
+              8,
+              12,
+              13,
+              26,
               32
             ],
             "predicted_blue": [
               2,
               5,
-              8
+              15
             ],
             "actual_red": [
               1,
@@ -1969,18 +1250,198 @@
           {
             "period": "2026113",
             "predicted_red": [
-              3,
-              10,
+              9,
+              11,
               12,
-              17,
-              25,
-              30,
+              15,
+              16,
+              23,
+              26
+            ],
+            "predicted_blue": [
+              1,
+              3,
+              10
+            ],
+            "actual_red": [
+              3,
+              4,
+              20,
+              24,
+              29,
+              30
+            ],
+            "actual_blue": 11,
+            "red_match": 0,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          }
+        ],
+        "fortune_stats": {
+          "eligible_rate": 0.07,
+          "profit_rate": 0.07,
+          "total_fortune": 420,
+          "total_cost": 4200,
+          "net_fortune": -3780
+        }
+      },
+      "冷热混合": {
+        "avg_red_match": 1.24,
+        "blue_accuracy": 0.17,
+        "distribution": {
+          "1": 46,
+          "0": 20,
+          "2": 25,
+          "3": 8,
+          "4": 1
+        },
+        "details": [
+          {
+            "period": "2026109",
+            "predicted_red": [
+              1,
+              8,
+              10,
+              11,
+              16,
+              21,
               33
             ],
             "predicted_blue": [
               10,
-              11,
+              13,
               14
+            ],
+            "actual_red": [
+              9,
+              12,
+              15,
+              26,
+              30,
+              33
+            ],
+            "actual_blue": 6,
+            "red_match": 1,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026110",
+            "predicted_red": [
+              3,
+              5,
+              7,
+              14,
+              25,
+              27,
+              32
+            ],
+            "predicted_blue": [
+              11,
+              12,
+              14
+            ],
+            "actual_red": [
+              2,
+              5,
+              16,
+              19,
+              26,
+              32
+            ],
+            "actual_blue": 14,
+            "red_match": 2,
+            "blue_match": 1,
+            "prize": "六等奖(含)",
+            "prize_amount": 35,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026111",
+            "predicted_red": [
+              8,
+              14,
+              16,
+              18,
+              19,
+              24,
+              31
+            ],
+            "predicted_blue": [
+              5,
+              7,
+              11
+            ],
+            "actual_red": [
+              6,
+              7,
+              14,
+              22,
+              31,
+              32
+            ],
+            "actual_blue": 5,
+            "red_match": 2,
+            "blue_match": 1,
+            "prize": "六等奖(含)",
+            "prize_amount": 35,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026112",
+            "predicted_red": [
+              1,
+              2,
+              3,
+              13,
+              16,
+              19,
+              30
+            ],
+            "predicted_blue": [
+              5,
+              13,
+              14
+            ],
+            "actual_red": [
+              1,
+              4,
+              11,
+              12,
+              17,
+              29
+            ],
+            "actual_blue": 11,
+            "red_match": 1,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026113",
+            "predicted_red": [
+              12,
+              15,
+              16,
+              20,
+              25,
+              29,
+              32
+            ],
+            "predicted_blue": [
+              1,
+              10,
+              13
             ],
             "actual_red": [
               3,
@@ -1992,9 +1453,189 @@
             ],
             "actual_blue": 11,
             "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          }
+        ],
+        "fortune_stats": {
+          "eligible_rate": 0.07,
+          "profit_rate": 0.07,
+          "total_fortune": 420,
+          "total_cost": 4200,
+          "net_fortune": -3780
+        }
+      },
+      "遗漏优先": {
+        "avg_red_match": 1.24,
+        "blue_accuracy": 0.21,
+        "distribution": {
+          "1": 47,
+          "0": 19,
+          "3": 7,
+          "2": 26,
+          "4": 1
+        },
+        "details": [
+          {
+            "period": "2026109",
+            "predicted_red": [
+              3,
+              8,
+              18,
+              21,
+              23,
+              25,
+              32
+            ],
+            "predicted_blue": [
+              5,
+              6,
+              13
+            ],
+            "actual_red": [
+              9,
+              12,
+              15,
+              26,
+              30,
+              33
+            ],
+            "actual_blue": 6,
+            "red_match": 0,
             "blue_match": 1,
             "prize": "六等奖(含)",
             "prize_amount": 35,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026110",
+            "predicted_red": [
+              7,
+              8,
+              10,
+              16,
+              18,
+              23,
+              27
+            ],
+            "predicted_blue": [
+              1,
+              10,
+              11
+            ],
+            "actual_red": [
+              2,
+              5,
+              16,
+              19,
+              26,
+              32
+            ],
+            "actual_blue": 14,
+            "red_match": 1,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026111",
+            "predicted_red": [
+              3,
+              4,
+              7,
+              10,
+              27,
+              29,
+              31
+            ],
+            "predicted_blue": [
+              7,
+              10,
+              13
+            ],
+            "actual_red": [
+              6,
+              7,
+              14,
+              22,
+              31,
+              32
+            ],
+            "actual_blue": 5,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026112",
+            "predicted_red": [
+              1,
+              4,
+              8,
+              23,
+              25,
+              27,
+              29
+            ],
+            "predicted_blue": [
+              2,
+              11,
+              13
+            ],
+            "actual_red": [
+              1,
+              4,
+              11,
+              12,
+              17,
+              29
+            ],
+            "actual_blue": 11,
+            "red_match": 3,
+            "blue_match": 1,
+            "prize": "五等奖(含)",
+            "prize_amount": 40,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026113",
+            "predicted_red": [
+              13,
+              18,
+              20,
+              23,
+              24,
+              27,
+              28
+            ],
+            "predicted_blue": [
+              2,
+              7,
+              13
+            ],
+            "actual_red": [
+              3,
+              4,
+              20,
+              24,
+              29,
+              30
+            ],
+            "actual_blue": 11,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
             "fortune_eligible": false,
             "fortune_amount": 0
           }
@@ -2007,31 +1648,32 @@
           "net_fortune": -3960
         }
       },
-      "福运优化": {
-        "avg_red_match": 1.22,
-        "blue_accuracy": 0.18,
+      "和值控制": {
+        "avg_red_match": 1.29,
+        "blue_accuracy": 0.16,
         "distribution": {
-          "2": 29,
-          "1": 40,
-          "0": 23,
-          "3": 8
+          "1": 39,
+          "2": 34,
+          "0": 20,
+          "3": 6,
+          "4": 1
         },
         "details": [
           {
             "period": "2026109",
             "predicted_red": [
-              5,
-              8,
+              1,
               10,
+              13,
               15,
-              16,
-              32,
+              23,
+              24,
               33
             ],
             "predicted_blue": [
-              1,
-              9,
-              16
+              2,
+              12,
+              15
             ],
             "actual_red": [
               9,
@@ -2052,18 +1694,18 @@
           {
             "period": "2026110",
             "predicted_red": [
-              7,
-              11,
-              14,
-              15,
-              26,
-              31,
-              32
+              3,
+              4,
+              6,
+              13,
+              18,
+              24,
+              28
             ],
             "predicted_blue": [
               5,
-              10,
-              11
+              13,
+              16
             ],
             "actual_red": [
               2,
@@ -2074,7 +1716,7 @@
               32
             ],
             "actual_blue": 14,
-            "red_match": 2,
+            "red_match": 0,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -2084,18 +1726,18 @@
           {
             "period": "2026111",
             "predicted_red": [
-              2,
-              4,
-              14,
-              17,
+              1,
+              6,
+              7,
               23,
-              25,
-              27
+              26,
+              30,
+              33
             ],
             "predicted_blue": [
-              3,
-              7,
-              15
+              2,
+              8,
+              13
             ],
             "actual_red": [
               6,
@@ -2106,7 +1748,7 @@
               32
             ],
             "actual_blue": 5,
-            "red_match": 1,
+            "red_match": 2,
             "blue_match": 0,
             "prize": null,
             "prize_amount": 0,
@@ -2118,16 +1760,16 @@
             "predicted_red": [
               2,
               9,
-              10,
+              14,
               17,
-              19,
-              26,
-              32
+              24,
+              25,
+              28
             ],
             "predicted_blue": [
-              1,
               6,
-              13
+              13,
+              14
             ],
             "actual_red": [
               1,
@@ -2148,18 +1790,377 @@
           {
             "period": "2026113",
             "predicted_red": [
-              1,
               4,
+              5,
+              6,
+              19,
+              20,
+              21,
+              33
+            ],
+            "predicted_blue": [
+              2,
+              4,
+              10
+            ],
+            "actual_red": [
+              3,
+              4,
+              20,
+              24,
+              29,
+              30
+            ],
+            "actual_blue": 11,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          }
+        ],
+        "fortune_stats": {
+          "eligible_rate": 0.07,
+          "profit_rate": 0.07,
+          "total_fortune": 420,
+          "total_cost": 4200,
+          "net_fortune": -3780
+        }
+      },
+      "连号感知": {
+        "avg_red_match": 1.46,
+        "blue_accuracy": 0.16,
+        "distribution": {
+          "2": 34,
+          "3": 12,
+          "1": 38,
+          "0": 15,
+          "4": 1
+        },
+        "details": [
+          {
+            "period": "2026109",
+            "predicted_red": [
+              2,
+              6,
+              12,
               13,
               14,
-              19,
-              25,
+              24,
               26
             ],
             "predicted_blue": [
+              4,
+              6,
+              7
+            ],
+            "actual_red": [
+              9,
+              12,
+              15,
+              26,
+              30,
+              33
+            ],
+            "actual_blue": 6,
+            "red_match": 2,
+            "blue_match": 1,
+            "prize": "六等奖(含)",
+            "prize_amount": 35,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026110",
+            "predicted_red": [
               3,
               6,
+              11,
+              12,
+              13,
+              14,
+              32
+            ],
+            "predicted_blue": [
+              4,
+              11,
+              12
+            ],
+            "actual_red": [
+              2,
+              5,
+              16,
+              19,
+              26,
+              32
+            ],
+            "actual_blue": 14,
+            "red_match": 1,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026111",
+            "predicted_red": [
+              2,
+              3,
+              12,
+              21,
+              29,
+              30,
+              33
+            ],
+            "predicted_blue": [
+              3,
+              7,
+              15
+            ],
+            "actual_red": [
+              6,
+              7,
+              14,
+              22,
+              31,
+              32
+            ],
+            "actual_blue": 5,
+            "red_match": 0,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026112",
+            "predicted_red": [
+              4,
+              11,
+              20,
+              24,
+              25,
+              27,
+              30
+            ],
+            "predicted_blue": [
+              1,
+              6,
+              9
+            ],
+            "actual_red": [
+              1,
+              4,
+              11,
+              12,
+              17,
+              29
+            ],
+            "actual_blue": 11,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026113",
+            "predicted_red": [
+              7,
+              10,
+              13,
+              14,
+              20,
+              24,
+              27
+            ],
+            "predicted_blue": [
+              1,
+              4,
+              12
+            ],
+            "actual_red": [
+              3,
+              4,
+              20,
+              24,
+              29,
+              30
+            ],
+            "actual_blue": 11,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          }
+        ],
+        "fortune_stats": {
+          "eligible_rate": 0.09,
+          "profit_rate": 0.09,
+          "total_fortune": 540,
+          "total_cost": 4200,
+          "net_fortune": -3660
+        }
+      },
+      "福运优化": {
+        "avg_red_match": 1.2,
+        "blue_accuracy": 0.17,
+        "distribution": {
+          "1": 45,
+          "0": 21,
+          "3": 7,
+          "2": 27
+        },
+        "details": [
+          {
+            "period": "2026109",
+            "predicted_red": [
+              7,
+              10,
+              12,
+              15,
+              20,
+              29,
+              33
+            ],
+            "predicted_blue": [
+              1,
+              6,
+              14
+            ],
+            "actual_red": [
+              9,
+              12,
+              15,
+              26,
+              30,
+              33
+            ],
+            "actual_blue": 6,
+            "red_match": 3,
+            "blue_match": 1,
+            "prize": "五等奖(含)",
+            "prize_amount": 40,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026110",
+            "predicted_red": [
+              1,
+              13,
+              14,
+              16,
+              24,
+              27,
+              32
+            ],
+            "predicted_blue": [
+              4,
+              9,
+              15
+            ],
+            "actual_red": [
+              2,
+              5,
+              16,
+              19,
+              26,
+              32
+            ],
+            "actual_blue": 14,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026111",
+            "predicted_red": [
+              7,
+              10,
+              13,
+              14,
+              15,
+              20,
+              31
+            ],
+            "predicted_blue": [
+              3,
+              10,
               13
+            ],
+            "actual_red": [
+              6,
+              7,
+              14,
+              22,
+              31,
+              32
+            ],
+            "actual_blue": 5,
+            "red_match": 3,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": true,
+            "fortune_amount": 60
+          },
+          {
+            "period": "2026112",
+            "predicted_red": [
+              3,
+              4,
+              10,
+              20,
+              26,
+              29,
+              33
+            ],
+            "predicted_blue": [
+              4,
+              8,
+              15
+            ],
+            "actual_red": [
+              1,
+              4,
+              11,
+              12,
+              17,
+              29
+            ],
+            "actual_blue": 11,
+            "red_match": 2,
+            "blue_match": 0,
+            "prize": null,
+            "prize_amount": 0,
+            "fortune_eligible": false,
+            "fortune_amount": 0
+          },
+          {
+            "period": "2026113",
+            "predicted_red": [
+              5,
+              8,
+              13,
+              19,
+              23,
+              26,
+              30
+            ],
+            "predicted_blue": [
+              4,
+              6,
+              14
             ],
             "actual_red": [
               3,
@@ -2188,38 +2189,38 @@
       }
     },
     "best_strategy": {
-      "name": "智能加权",
-      "avg_red_match": 1.4,
-      "improvement": 0.1188
+      "name": "连号感知",
+      "avg_red_match": 1.46,
+      "improvement": 0.1788
     },
     "ranking": [
       [
-        "智能加权",
-        1.4
-      ],
-      [
-        "遗漏优先",
-        1.36
-      ],
-      [
-        "和值控制",
-        1.35
-      ],
-      [
         "连号感知",
-        1.28
-      ],
-      [
-        "福运优化",
-        1.22
-      ],
-      [
-        "冷热混合",
-        1.2
+        1.46
       ],
       [
         "三区均衡",
-        1.15
+        1.32
+      ],
+      [
+        "和值控制",
+        1.29
+      ],
+      [
+        "冷热混合",
+        1.24
+      ],
+      [
+        "遗漏优先",
+        1.24
+      ],
+      [
+        "福运优化",
+        1.2
+      ],
+      [
+        "智能加权",
+        1.16
       ]
     ]
   },
@@ -2228,68 +2229,74 @@
     "test_periods": 100,
     "ticket_cost": 42,
     "match_stats": {
-      "avg_red_match": 1.2,
-      "blue_accuracy": 0.16,
+      "avg_red_match": 1.34,
+      "blue_accuracy": 0.18,
       "distribution": {
-        "2": 22,
-        "1": 43,
-        "0": 24,
-        "3": 11
+        "2": 27,
+        "0": 20,
+        "3": 12,
+        "1": 40,
+        "4": 1
       }
     },
     "fortune_stats": {
-      "eligible_count": 8,
-      "eligible_rate": 8.0,
-      "eligible_rate_desc": "8/100 期触发福运奖"
+      "eligible_count": 12,
+      "eligible_rate": 12.0,
+      "eligible_rate_desc": "12/100 期触发福运奖"
     },
     "profit_stats": {
       "total_cost": 4200,
-      "total_fortune": 480,
-      "total_regular_prize": 575,
-      "total_income": 1055,
-      "net_profit": -3145,
-      "roi": -74.88,
-      "profit_periods": 8,
-      "profit_rate": 8.0
+      "total_fortune": 720,
+      "total_regular_prize": 665,
+      "total_income": 1385,
+      "net_profit": -2815,
+      "roi": -67.02,
+      "profit_periods": 12,
+      "profit_rate": 12.0
     },
     "fortune_by_red_match": {
       "2": {
-        "count": 22,
-        "fortune_eligible": 0,
-        "fortune_amount": 0
-      },
-      "1": {
-        "count": 43,
+        "count": 27,
         "fortune_eligible": 0,
         "fortune_amount": 0
       },
       "0": {
-        "count": 24,
+        "count": 20,
         "fortune_eligible": 0,
         "fortune_amount": 0
       },
       "3": {
-        "count": 11,
-        "fortune_eligible": 8,
-        "fortune_amount": 480
+        "count": 12,
+        "fortune_eligible": 11,
+        "fortune_amount": 660
+      },
+      "1": {
+        "count": 40,
+        "fortune_eligible": 0,
+        "fortune_amount": 0
+      },
+      "4": {
+        "count": 1,
+        "fortune_eligible": 1,
+        "fortune_amount": 60
       }
     },
     "details": [
       {
         "period": "2026104",
         "predicted_red": [
-          3,
-          7,
-          14,
-          17,
-          18,
-          25,
-          26
+          5,
+          12,
+          13,
+          15,
+          16,
+          24,
+          27
         ],
         "predicted_blue": [
-          5,
-          7,
-          14
+          1,
+          10,
+          11
         ],
         "actual_red": [
           11,
@@ -2300,7 +2307,7 @@
           31
         ],
         "actual_blue": 3,
-        "red_match": 0,
+        "red_match": 2,
         "blue_match": 0,
         "prize": null,
         "prize_amount": 0,
@@ -2310,18 +2317,18 @@
       {
         "period": "2026105",
         "predicted_red": [
-          2,
           3,
-          10,
-          13,
-          17,
-          23,
-          30
+          4,
+          19,
+          20,
+          26,
+          29,
+          32
         ],
         "predicted_blue": [
-          4,
-          9,
-          12
+          5,
+          7,
+          11
         ],
         "actual_red": [
           2,
@@ -2332,28 +2339,28 @@
           30
         ],
         "actual_blue": 8,
-        "red_match": 3,
+        "red_match": 1,
         "blue_match": 0,
         "prize": null,
         "prize_amount": 0,
-        "fortune_eligible": true,
-        "fortune_amount": 60
+        "fortune_eligible": false,
+        "fortune_amount": 0
       },
       {
         "period": "2026106",
         "predicted_red": [
-          2,
-          10,
-          15,
-          16,
-          20,
+          4,
+          5,
+          12,
+          19,
           21,
-          27
+          23,
+          29
         ],
         "predicted_blue": [
-          1,
-          10,
-          14
+          4,
+          7,
+          13
         ],
         "actual_red": [
           6,
@@ -2365,27 +2372,27 @@
         ],
         "actual_blue": 14,
         "red_match": 0,
-        "blue_match": 1,
-        "prize": "六等奖(含)",
-        "prize_amount": 35,
+        "blue_match": 0,
+        "prize": null,
+        "prize_amount": 0,
         "fortune_eligible": false,
         "fortune_amount": 0
       },
       {
         "period": "2026107",
         "predicted_red": [
-          5,
-          8,
-          12,
-          15,
-          23,
-          27,
-          32
+          7,
+          11,
+          14,
+          17,
+          26,
+          30,
+          31
         ],
         "predicted_blue": [
-          1,
-          7,
-          11
+          2,
+          6,
+          15
         ],
         "actual_red": [
           1,
@@ -2406,18 +2413,18 @@
       {
         "period": "2026108",
         "predicted_red": [
-          4,
-          5,
-          15,
+          7,
+          11,
+          18,
+          20,
+          22,
           23,
-          26,
-          28,
-          29
+          30
         ],
         "predicted_blue": [
-          3,
-          7,
-          14
+          5,
+          10,
+          15
         ],
         "actual_red": [
           6,
@@ -2428,7 +2435,7 @@
           28
         ],
         "actual_blue": 16,
-        "red_match": 1,
+        "red_match": 2,
         "blue_match": 0,
         "prize": null,
         "prize_amount": 0,
@@ -2438,18 +2445,18 @@
       {
         "period": "2026109",
         "predicted_red": [
-          3,
-          5,
-          14,
-          22,
-          23,
-          30,
-          33
+          2,
+          7,
+          10,
+          15,
+          17,
+          28,
+          29
         ],
         "predicted_blue": [
-          4,
-          9,
-          14
+          1,
+          10,
+          11
         ],
         "actual_red": [
           9,
@@ -2460,7 +2467,7 @@
           33
         ],
         "actual_blue": 6,
-        "red_match": 2,
+        "red_match": 1,
         "blue_match": 0,
         "prize": null,
         "prize_amount": 0,
@@ -2471,17 +2478,17 @@
         "period": "2026110",
         "predicted_red": [
           4,
-          6,
-          14,
-          15,
+          11,
+          12,
+          16,
           20,
-          27,
-          32
+          21,
+          29
         ],
         "predicted_blue": [
-          1,
+          2,
           10,
-          11
+          13
         ],
         "actual_red": [
           2,
@@ -2503,17 +2510,17 @@
         "period": "2026111",
         "predicted_red": [
           2,
-          4,
-          9,
+          12,
           14,
-          21,
-          25,
-          33
+          19,
+          23,
+          26,
+          27
         ],
         "predicted_blue": [
-          2,
+          3,
           10,
-          16
+          14
         ],
         "actual_red": [
           6,
@@ -2534,18 +2541,18 @@
       {
         "period": "2026112",
         "predicted_red": [
+          1,
           3,
-          11,
           12,
-          20,
-          21,
+          15,
+          26,
           28,
           31
         ],
         "predicted_blue": [
-          3,
-          9,
-          15
+          2,
+          7,
+          16
         ],
         "actual_red": [
           1,
@@ -2566,18 +2573,18 @@
       {
         "period": "2026113",
         "predicted_red": [
-          3,
-          8,
-          9,
-          14,
-          17,
+          7,
+          10,
+          19,
+          20,
+          22,
           25,
-          32
+          31
         ],
         "predicted_blue": [
-          4,
-          6,
-          15
+          2,
+          9,
+          11
         ],
         "actual_red": [
           3,
@@ -2589,42 +2596,43 @@
         ],
         "actual_blue": 11,
         "red_match": 1,
-        "blue_match": 0,
-        "prize": null,
-        "prize_amount": 0,
+        "blue_match": 1,
+        "prize": "六等奖(含)",
+        "prize_amount": 35,
         "fortune_eligible": false,
         "fortune_amount": 0
       }
     ],
     "summary": {
       "conclusion": "亏损",
-      "avg_per_period": -31.45,
-      "fortune_contribution": 45.5
+      "avg_per_period": -28.15,
+      "fortune_contribution": 51.99
     }
   },
-  "avg_red_match": 1.18,
+  "avg_red_match": 1.23,
   "avg_random_match": 1.0928,
-  "improvement": 0.0872,
-  "improvement_percent": 7.98,
-  "blue_accuracy": 0.07,
+  "improvement": 0.1372,
+  "improvement_percent": 12.55,
+  "blue_accuracy": 0.06,
   "distribution": {
-    "1": 49,
-    "2": 21,
-    "0": 21,
-    "3": 9
+    "2": 30,
+    "1": 38,
+    "0": 24,
+    "3": 7,
+    "4": 1
   },
   "details": [
     {
       "period": "2026109",
       "predicted_red": [
-        5,
-        8,
         9,
-        12,
-        23,
-        24
+        11,
+        13,
+        20,
+        27,
+        31
       ],
-      "predicted_blue": 6,
+      "predicted_blue": 1,
       "actual_red": [
         9,
         12,
@@ -2634,24 +2642,24 @@
         33
       ],
       "actual_blue": 6,
-      "red_match": 2,
-      "blue_match": 1,
-      "prize": "六等奖",
-      "prize_amount": 5,
+      "red_match": 1,
+      "blue_match": 0,
+      "prize": null,
+      "prize_amount": 0,
       "fortune_eligible": false,
       "fortune_amount": 0
     },
     {
       "period": "2026110",
       "predicted_red": [
-        1,
+        5,
         6,
-        18,
-        26,
-        27,
-        29
+        14,
+        21,
+        28,
+        33
       ],
-      "predicted_blue": 16,
+      "predicted_blue": 1,
       "actual_red": [
         2,
         5,
@@ -2671,14 +2679,14 @@
     {
       "period": "2026111",
       "predicted_red": [
-        6,
-        8,
-        9,
-        13,
-        29,
-        30
+        4,
+        5,
+        18,
+        20,
+        25,
+        26
       ],
-      "predicted_blue": 5,
+      "predicted_blue": 3,
       "actual_red": [
         6,
         7,
@@ -2688,24 +2696,24 @@
         32
       ],
       "actual_blue": 5,
-      "red_match": 1,
-      "blue_match": 1,
-      "prize": "六等奖",
-      "prize_amount": 5,
+      "red_match": 0,
+      "blue_match": 0,
+      "prize": null,
+      "prize_amount": 0,
       "fortune_eligible": false,
       "fortune_amount": 0
     },
     {
       "period": "2026112",
       "predicted_red": [
-        2,
-        3,
-        6,
-        24,
-        26,
+        9,
+        11,
+        19,
+        21,
+        27,
         28
       ],
-      "predicted_blue": 2,
+      "predicted_blue": 7,
       "actual_red": [
         1,
         4,
@@ -2715,7 +2723,7 @@
         29
       ],
       "actual_blue": 11,
-      "red_match": 0,
+      "red_match": 1,
       "blue_match": 0,
       "prize": null,
       "prize_amount": 0,
@@ -2725,14 +2733,14 @@
     {
       "period": "2026113",
       "predicted_red": [
+        1,
         5,
-        10,
-        15,
-        25,
-        31,
-        32
+        17,
+        18,
+        27,
+        31
       ],
-      "predicted_blue": 3,
+      "predicted_blue": 13,
       "actual_red": [
         3,
         4,
@@ -2750,31 +2758,31 @@
       "fortune_amount": 0
     }
   ],
-  "best_strategy_name": "和值控制",
+  "best_strategy_name": "三区均衡",
   "ranking": [
     [
       "智能加权",
-      1.11
-    ],
-    [
-      "三区均衡",
-      0.93
-    ],
-    [
-      "冷热混合",
-      1.17
-    ],
-    [
-      "遗漏优先",
       1.04
     ],
     [
+      "三区均衡",
+      1.23
+    ],
+    [
+      "冷热混合",
+      1.1
+    ],
+    [
+      "遗漏优先",
+      0.99
+    ],
+    [
       "和值控制",
-      1.18
+      1.01
     ],
     [
       "连号感知",
-      1.03
+      0.98
     ]
   ]
 }
