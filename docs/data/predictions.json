@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:11:20.102911",
+  "generated_at": "2026-12-22T20:29:22.070832",
   "based_on_period": "2026113",
   "based_on_date": "2026-09-29",
   "total_history": 3510,
@@ -12,21 +12,21 @@
         "id": 1,
         "strategy": "智能加权",
         "red": [
-          6,
-          20,
-          24,
-          29,
-          30,
-          32
+          2,
+          11,
+          13,
+          14,
+          16,
+          21
         ],
-        "blue": 15,
+        "blue": 13,
         "red_count": 6,
         "blue_count": 1,
-        "sum": 141,
-        "span": 26,
-        "odd_count": 1,
-        "big_count": 5,
-        "zone_dist": "1:1:4",
+        "sum": 77,
+        "span": 19,
+        "odd_count": 3,
+        "big_count": 1,
+        "zone_dist": "2:4:0",
         "meta": {
           "method": "weighted"
         }
@@ -36,18 +36,18 @@
         "strategy": "三区均衡",
         "red": [
           1,
-          8,
-          12,
-          21,
+          2,
+          15,
+          18,
           23,
-          30
+          25
         ],
-        "blue": 2,
+        "blue": 10,
         "red_count": 6,
         "blue_count": 1,
-        "sum": 95,
-        "span": 29,
-        "odd_count": 3,
+        "sum": 84,
+        "span": 24,
+        "odd_count": 4,
         "big_count": 3,
         "zone_dist": "2:2:2",
         "meta": {
@@ -63,21 +63,21 @@
         "id": 3,
         "strategy": "冷热混合",
         "red": [
-          5,
-          11,
-          15,
-          16,
-          27,
-          31
+          3,
+          12,
+          14,
+          22,
+          26,
+          30
         ],
-        "blue": 7,
+        "blue": 13,
         "red_count": 6,
         "blue_count": 1,
-        "sum": 105,
-        "span": 26,
-        "odd_count": 5,
-        "big_count": 2,
-        "zone_dist": "2:2:2",
+        "sum": 107,
+        "span": 27,
+        "odd_count": 1,
+        "big_count": 3,
+        "zone_dist": "1:3:2",
         "meta": {
           "method": "cold_hot_mix",
           "ratio": "3热:2温:1冷"
@@ -88,20 +88,20 @@
         "strategy": "遗漏优先",
         "red": [
           9,
-          10,
-          18,
+          13,
+          15,
           21,
           25,
-          28
+          27
         ],
         "blue": 13,
         "red_count": 6,
         "blue_count": 1,
-        "sum": 111,
-        "span": 19,
-        "odd_count": 3,
-        "big_count": 4,
-        "zone_dist": "2:2:2",
+        "sum": 110,
+        "span": 18,
+        "odd_count": 6,
+        "big_count": 3,
+        "zone_dist": "1:3:2",
         "meta": {
           "method": "missing_focused"
         }
@@ -110,24 +110,24 @@
         "id": 5,
         "strategy": "和值控制",
         "red": [
-          1,
-          8,
+          3,
           11,
+          15,
+          16,
           25,
-          32,
-          33
+          28
         ],
-        "blue": 4,
+        "blue": 15,
         "red_count": 6,
         "blue_count": 1,
-        "sum": 110,
-        "span": 32,
+        "sum": 98,
+        "span": 25,
         "odd_count": 4,
-        "big_count": 3,
-        "zone_dist": "3:0:3",
+        "big_count": 2,
+        "zone_dist": "2:2:2",
         "meta": {
           "method": "sum_controlled",
-          "sum": 110,
+          "sum": 98,
           "target_range": [
             82,
             118
@@ -145,26 +145,26 @@
         "id": 1,
         "strategy": "智能加权",
         "red": [
-          3,
-          4,
+          6,
           10,
-          20,
-          25,
+          21,
+          24,
+          27,
           28,
-          33
+          31
         ],
         "blue": [
-          4,
-          11,
-          13
+          1,
+          8,
+          12
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 123,
-        "span": 30,
+        "sum": 147,
+        "span": 25,
         "odd_count": 3,
-        "big_count": 4,
-        "zone_dist": "3:1:3",
+        "big_count": 5,
+        "zone_dist": "2:1:4",
         "meta": {
           "method": "weighted"
         }
@@ -174,31 +174,31 @@
         "strategy": "三区均衡",
         "red": [
           1,
-          6,
-          9,
-          18,
-          20,
-          26,
-          32
+          10,
+          13,
+          22,
+          29,
+          30,
+          31
         ],
         "blue": [
-          1,
-          3,
-          14
+          2,
+          4,
+          13
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 112,
-        "span": 31,
-        "odd_count": 2,
+        "sum": 136,
+        "span": 30,
+        "odd_count": 4,
         "big_count": 4,
-        "zone_dist": "3:2:2",
+        "zone_dist": "2:2:3",
         "meta": {
           "method": "zone_balanced",
           "zone_dist": [
-            3,
             2,
-            2
+            2,
+            3
           ]
         }
       },
@@ -207,25 +207,25 @@
         "strategy": "冷热混合",
         "red": [
           2,
-          5,
-          14,
-          16,
-          22,
-          26,
-          29
+          3,
+          9,
+          11,
+          23,
+          24,
+          30
         ],
         "blue": [
           3,
-          4,
-          15
+          7,
+          9
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 114,
-        "span": 27,
-        "odd_count": 2,
+        "sum": 102,
+        "span": 28,
+        "odd_count": 4,
         "big_count": 3,
-        "zone_dist": "2:3:2",
+        "zone_dist": "4:0:3",
         "meta": {
           "method": "cold_hot_mix",
           "ratio": "3热:2温:2冷"
@@ -243,48 +243,48 @@
         "id": 1,
         "strategy": "福运优化",
         "red": [
-          2,
-          6,
-          12,
-          15,
-          18,
-          23,
-          33
+          1,
+          3,
+          17,
+          19,
+          28,
+          29,
+          32
         ],
         "blue": [
-          4,
-          7,
-          15
+          2,
+          8,
+          12
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 109,
+        "sum": 129,
         "span": 31,
-        "odd_count": 3,
-        "big_count": 3,
-        "zone_dist": "2:3:2",
+        "odd_count": 5,
+        "big_count": 5,
+        "zone_dist": "2:2:3",
         "meta": {
           "method": "fortune_optimized",
-          "combination_score": "92/100",
-          "search_attempts": 2,
+          "combination_score": "90/100",
+          "search_attempts": 3,
           "expand_notes": "7+3 复式 → 21注 = 42元",
           "red_structure": {
-            "sum": 109,
+            "sum": 129,
             "target_sum": 119,
-            "odd_even": "3奇:4偶",
-            "zone_distribution": "2:3:2",
-            "consecutive_pairs": 0,
-            "tail_digit_types": 5,
+            "odd_even": "5奇:2偶",
+            "zone_distribution": "2:2:3",
+            "consecutive_pairs": 1,
+            "tail_digit_types": 6,
             "cold_numbers": [
-              23
+              19
             ],
             "warm_numbers": [
-              2,
-              6,
-              12,
-              15,
-              18,
-              33
+              1,
+              3,
+              17,
+              28,
+              29,
+              32
             ],
             "hot_numbers": []
           },
@@ -306,50 +306,51 @@
         "id": 2,
         "strategy": "福运优化",
         "red": [
-          2,
-          8,
-          10,
+          4,
+          16,
+          17,
           19,
-          20,
-          31,
-          33
+          22,
+          25,
+          29
         ],
         "blue": [
-          5,
-          6,
+          3,
+          7,
           14
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 123,
-        "span": 31,
-        "odd_count": 3,
-        "big_count": 4,
-        "zone_dist": "3:2:2",
+        "sum": 132,
+        "span": 25,
+        "odd_count": 4,
+        "big_count": 5,
+        "zone_dist": "1:4:2",
         "meta": {
           "method": "fortune_optimized",
-          "combination_score": "100/100",
+          "combination_score": "88/100",
           "search_attempts": 1,
           "expand_notes": "7+3 复式 → 21注 = 42元",
           "red_structure": {
-            "sum": 123,
+            "sum": 132,
             "target_sum": 119,
-            "odd_even": "3奇:4偶",
-            "zone_distribution": "3:2:2",
+            "odd_even": "4奇:3偶",
+            "zone_distribution": "1:4:2",
             "consecutive_pairs": 1,
             "tail_digit_types": 6,
             "cold_numbers": [
-              19,
-              20
+              19
             ],
             "warm_numbers": [
-              2,
-              8,
-              10,
-              31,
-              33
+              4,
+              16,
+              17,
+              29
             ],
-            "hot_numbers": []
+            "hot_numbers": [
+              22,
+              25
+            ]
           },
           "pool_info": {
             "analysis_window": "最近100期",
@@ -369,50 +370,51 @@
         "id": 3,
         "strategy": "福运优化",
         "red": [
-          2,
+          1,
+          5,
           10,
-          12,
+          14,
           15,
-          21,
-          31,
+          26,
           33
         ],
         "blue": [
-          3,
-          7,
-          11
+          5,
+          10,
+          15
         ],
         "red_count": 7,
         "blue_count": 3,
-        "sum": 124,
-        "span": 31,
+        "sum": 104,
+        "span": 32,
         "odd_count": 4,
-        "big_count": 3,
-        "zone_dist": "2:3:2",
+        "big_count": 2,
+        "zone_dist": "3:2:2",
         "meta": {
           "method": "fortune_optimized",
-          "combination_score": "92/100",
+          "combination_score": "100/100",
           "search_attempts": 3,
           "expand_notes": "7+3 复式 → 21注 = 42元",
           "red_structure": {
-            "sum": 124,
+            "sum": 104,
             "target_sum": 119,
             "odd_even": "4奇:3偶",
-            "zone_distribution": "2:3:2",
-            "consecutive_pairs": 0,
-            "tail_digit_types": 5,
+            "zone_distribution": "3:2:2",
+            "consecutive_pairs": 1,
+            "tail_digit_types": 6,
             "cold_numbers": [
-              21
+              26
             ],
             "warm_numbers": [
-              2,
+              1,
+              5,
               10,
-              12,
               15,
-              31,
               33
             ],
-            "hot_numbers": []
+            "hot_numbers": [
+              14
+            ]
           },
           "pool_info": {
             "analysis_window": "最近100期",
@@ -435,21 +437,21 @@
       "id": 1,
       "strategy": "智能加权",
       "red": [
-        6,
-        20,
-        24,
-        29,
-        30,
-        32
+        2,
+        11,
+        13,
+        14,
+        16,
+        21
       ],
-      "blue": 15,
+      "blue": 13,
       "red_count": 6,
       "blue_count": 1,
-      "sum": 141,
-      "span": 26,
-      "odd_count": 1,
-      "big_count": 5,
-      "zone_dist": "1:1:4",
+      "sum": 77,
+      "span": 19,
+      "odd_count": 3,
+      "big_count": 1,
+      "zone_dist": "2:4:0",
       "meta": {
         "method": "weighted"
       }
@@ -459,18 +461,18 @@
       "strategy": "三区均衡",
       "red": [
         1,
-        8,
-        12,
-        21,
+        2,
+        15,
+        18,
         23,
-        30
+        25
       ],
-      "blue": 2,
+      "blue": 10,
       "red_count": 6,
       "blue_count": 1,
-      "sum": 95,
-      "span": 29,
-      "odd_count": 3,
+      "sum": 84,
+      "span": 24,
+      "odd_count": 4,
       "big_count": 3,
       "zone_dist": "2:2:2",
       "meta": {
@@ -486,21 +488,21 @@
       "id": 3,
       "strategy": "冷热混合",
       "red": [
-        5,
-        11,
-        15,
-        16,
-        27,
-        31
+        3,
+        12,
+        14,
+        22,
+        26,
+        30
       ],
-      "blue": 7,
+      "blue": 13,
       "red_count": 6,
       "blue_count": 1,
-      "sum": 105,
-      "span": 26,
-      "odd_count": 5,
-      "big_count": 2,
-      "zone_dist": "2:2:2",
+      "sum": 107,
+      "span": 27,
+      "odd_count": 1,
+      "big_count": 3,
+      "zone_dist": "1:3:2",
       "meta": {
         "method": "cold_hot_mix",
         "ratio": "3热:2温:1冷"
@@ -511,20 +513,20 @@
       "strategy": "遗漏优先",
       "red": [
         9,
-        10,
-        18,
+        13,
+        15,
         21,
         25,
-        28
+        27
       ],
       "blue": 13,
       "red_count": 6,
       "blue_count": 1,
-      "sum": 111,
-      "span": 19,
-      "odd_count": 3,
-      "big_count": 4,
-      "zone_dist": "2:2:2",
+      "sum": 110,
+      "span": 18,
+      "odd_count": 6,
+      "big_count": 3,
+      "zone_dist": "1:3:2",
       "meta": {
         "method": "missing_focused"
       }
@@ -533,24 +535,24 @@
       "id": 5,
       "strategy": "和值控制",
       "red": [
-        1,
-        8,
+        3,
         11,
+        15,
+        16,
         25,
-        32,
-        33
+        28
       ],
-      "blue": 4,
+      "blue": 15,
       "red_count": 6,
       "blue_count": 1,
-      "sum": 110,
-      "span": 32,
+      "sum": 98,
+      "span": 25,
       "odd_count": 4,
-      "big_count": 3,
-      "zone_dist": "3:0:3",
+      "big_count": 2,
+      "zone_dist": "2:2:2",
       "meta": {
         "method": "sum_controlled",
-        "sum": 110,
+        "sum": 98,
         "target_range": [
           82,
           118
